@@ -24,6 +24,7 @@ nav a{text-decoration:none;font-weight:600;display:inline-flex;align-items:cente
 .btn.alt{background:none;color:inherit;border-color:currentColor}.btn:hover{text-decoration:underline}
 .blue{background:var(--n);color:#fff}.jio{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,6vw,88px)}
 .blue h2{margin-bottom:12px}.current{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:20px;margin-bottom:clamp(24px,3.5vw,44px)}.current b{color:var(--y)}
+.current{margin-bottom:24px}.path{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:clamp(32px,4vw,52px)}.path li{background:#28337f;border-radius:14px;padding:16px 20px}.path span{display:block}.path b{font:700 clamp(20px,2vw,25px)/1.2 Gabarito,sans-serif}.path li:last-child{background:var(--y);color:var(--n)}
 .jio ul{display:grid;gap:16px;margin-top:28px;max-width:62ch}.jio li b{color:var(--y)}
 .bars{display:grid;gap:30px;align-content:start}.bars strong{display:block;font-size:clamp(36px,4vw,52px);line-height:1.1;font-weight:800}
 .bars i{display:block;height:20px;margin-top:10px;border-radius:5px;background:linear-gradient(90deg,var(--y) var(--v),#34408f var(--v))}.bars p{font-size:15px;color:#c9d0f7}
@@ -43,6 +44,6 @@ article header p{margin-top:4px}article ul,.jio ul{list-style:none}article li{pa
 .edu{margin-top:40px;padding-top:24px;border-top:2px solid var(--n)}
 footer{background:var(--b);color:#fff}footer h2{margin-bottom:12px}footer .cta{margin-top:24px}footer .btn:not(.alt){background:#fff;color:var(--n);border-color:#fff}
 @media(max-width:860px){.hero,.jio,.two{grid-template-columns:minmax(0,1fr)}.art{width:100%}.apps li,.apps li:nth-child(-n+2){grid-column:span 3}.apps li:first-child{grid-column:span 6}}
-@media(max-width:600px){article{grid-template-columns:minmax(0,1fr)}.strip a{grid-template-columns:84px minmax(0,1fr)}.strip span{display:none}.strip i{grid-column:2}.axis{margin-left:84px}nav b{font-size:17px}nav div{gap:12px;font-size:15px}.apps a{padding:16px}.apps b{font-size:17px}}
+@media(max-width:600px){.path{grid-template-columns:minmax(0,1fr)}article{grid-template-columns:minmax(0,1fr)}.strip a{grid-template-columns:84px minmax(0,1fr)}.strip span{display:none}.strip i{grid-column:2}.axis{margin-left:84px}nav b{font-size:17px}nav div{gap:12px;font-size:15px}.apps a{padding:16px}.apps b{font-size:17px}}
 @media(max-width:380px){nav>a{display:none}nav{justify-content:center}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
