@@ -23,6 +23,7 @@ nav a{text-decoration:none;font-weight:600;display:inline-flex;align-items:cente
 .btn{display:inline-flex;align-items:center;min-height:50px;padding:0 22px;border-radius:12px;background:var(--n);color:#fff;border:2px solid var(--n);font-weight:700;font-size:18px;text-decoration:none}
 .btn.alt{background:none;color:inherit;border-color:currentColor}.btn:hover{text-decoration:underline}
 .blue{background:var(--n);color:#fff}.jio{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,6vw,88px)}
+.blue h2{margin-bottom:12px}.now{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:20px;margin-bottom:clamp(24px,3.5vw,44px)}.now b{color:var(--y)}
 .jio ul{display:grid;gap:16px;margin-top:28px;max-width:62ch}.jio li b{color:var(--y)}
 .bars{display:grid;gap:30px;align-content:start}.bars strong{display:block;font-size:clamp(36px,4vw,52px);line-height:1.1;font-weight:800}
 .bars i{display:block;height:20px;margin-top:10px;border-radius:5px;background:linear-gradient(90deg,var(--y) var(--v),#34408f var(--v))}.bars p{font-size:15px;color:#c9d0f7}
